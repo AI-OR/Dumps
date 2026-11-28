@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Test video</title>
+  <style>
+    body { margin: 0; padding: 3rem 1.25rem; background: #111827; color: #f9fafb; font: 1rem system-ui, sans-serif; }
+    main { max-width: 45rem; margin: auto; }
+    video { display: block; width: 100%; height: auto; background: #000; border-radius: .5rem; }
+    a { color: #a5d8ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Test video</h1>
+    <video controls playsinline preload="metadata" width="320" height="180">
+      <source src="./test-pattern.mp4" type="video/mp4">
+      Your browser doesn't support embedded video.
+    </video>
+    <p><a href="./test-pattern.mp4">Open the MP4 directly</a></p>
+  </main>
+</body>
+</html>
